@@ -7,7 +7,7 @@ This project simulates real-world university asset management operations, includ
 
 ## Student Information
 **Name:** [Saroj Khatri]  
-**Student ID:** [Your Student ID]  
+**Student ID:** [S2501249]  
 **Course:** ITS105 Programming Fundamentals  
 **Trimester:** 3 2025  
 **Instructor:** Brighter Agyemang
@@ -309,7 +309,7 @@ This project is submitted as coursework for ITS105 Programming Fundamentals at N
 ## Contact
 
 For questions about this project:
-- **Email:** [your.email@student.naps.edu.au]
+- **Email:** [Khatrisaroj082@gmail.com]
 - **GitHub:** [https://github.com/sarojkhatri7]
 
 ---
