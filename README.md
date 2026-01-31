@@ -6,8 +6,8 @@ This is a console-based University Inventory Management System developed as part
 This project simulates real-world university asset management operations, including equipment categorization, assignment tracking, and maintenance scheduling.
 
 ## Student Information
-**Name:** [Saroj Khatri]  
-**Student ID:** [S2501249]  
+**Name:** Saroj Khatri 
+**Student ID:** S2501249 
 **Course:** ITS105 Programming Fundamentals  
 **Trimester:** 3 2025  
 **Instructor:** Brighter Agyemang
